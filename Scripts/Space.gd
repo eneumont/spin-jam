@@ -9,11 +9,15 @@ enum Type {
 }
 
 class Data:
-	var tele_tp_pos: Vector3
+	var tp_pos: Vector3
+	var dialogue: Array
+	var options: Array
+	var enemy_list: Array
+	var items_list: Array
 	
 	func _init() -> void:
 		pass
-	
+
 var space_type: Type
 var data: Data
 
