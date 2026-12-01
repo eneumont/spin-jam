@@ -14,7 +14,7 @@
 position = Vector2(290, 303)
 
 [node name="Room" parent="Backgrounds" unique_id=502063425 instance=ExtResource("1_fucd8")]
-position = Vector2(671, 125)
+position = Vector2(670, 107)
 
 [node name="SpaceManager" type="Node2D" parent="." unique_id=1019700238]
 position = Vector2(0, 50)

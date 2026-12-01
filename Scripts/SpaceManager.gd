@@ -201,9 +201,11 @@ func set_marker_neighbors() -> void:
 
 #set markers avaiable neighbors to specific path and set specific spaces
 func setup_tutorial():
+	PlayerData.round = 1
+	
 	#tutorial spaces
 	var mark = $Markers/Mark4
-	create_space(Space.Type.START, Space.Data.new(), mark)
+	create_space(Space.Type.START, Space.Data.new({}), mark)
 	mark.available_Neighbors = {
 		Marker.Dir.UP: $Markers/Mark8,
 		Marker.Dir.UR: $Markers/Mark11,
@@ -212,14 +214,14 @@ func setup_tutorial():
 	}
 	
 	mark = $Markers/Mark8
-	create_space(Space.Type.EVENT, Space.Data.new(), mark)
+	create_space(Space.Type.EVENT, Space.Data.new({}), mark)
 	mark.available_Neighbors = {
 		Marker.Dir.RIGHT: $Markers/Mark11,
 		Marker.Dir.DOWN: $Markers/Mark4
 	}
 	
 	mark = $Markers/Mark11
-	create_space(Space.Type.FIGHT, Space.Data.new(), mark)
+	create_space(Space.Type.FIGHT, Space.Data.new({}), mark)
 	mark.available_Neighbors = {
 		Marker.Dir.DOWN: $Markers/Mark4,
 		Marker.Dir.LEFT: $Markers/Mark8,
@@ -227,7 +229,7 @@ func setup_tutorial():
 	}
 	
 	mark = $Markers/Mark5
-	create_space(Space.Type.RANDOM, Space.Data.new(), mark)
+	create_space(Space.Type.RANDOM, Space.Data.new({}), mark)
 	mark.available_Neighbors = {
 		Marker.Dir.UP: $Markers/Mark4,
 		Marker.Dir.RIGHT: $Markers/Mark20,
@@ -235,7 +237,7 @@ func setup_tutorial():
 	}
 	
 	mark = $Markers/Mark20
-	create_space(Space.Type.SPIN, Space.Data.new(), mark)
+	create_space(Space.Type.SPIN, Space.Data.new({}), mark)
 	mark.available_Neighbors = {
 		Marker.Dir.UP: $Markers/Mark4,
 		Marker.Dir.DOWN: $Markers/Mark19,
@@ -243,82 +245,82 @@ func setup_tutorial():
 	}
 	
 	mark = $Markers/Mark19
-	create_space(Space.Type.END, Space.Data.new(), mark)
+	create_space(Space.Type.END, Space.Data.new({}), mark)
 	mark.available_Neighbors = {
 		Marker.Dir.UP: $Markers/Mark20,
 		Marker.Dir.RIGHT: $Markers/Mark24
 	}
 	
 	mark = $Markers/Mark24
-	create_space(Space.Type.TELEPORT, Space.Data.new(), mark)
+	create_space(Space.Type.TELEPORT, Space.Data.new({}), mark)
 	mark.available_Neighbors = {
 		Marker.Dir.LEFT: $Markers/Mark19
 	}
 	
 	mark = $Markers/Mark1
-	create_space(Space.Type.TELEPORT, Space.Data.new(), mark)
+	create_space(Space.Type.TELEPORT, Space.Data.new({}), mark)
 	mark.available_Neighbors = {
 		Marker.Dir.RIGHT: $Markers/Mark16
 	}
 	
 	mark = $Markers/Mark16
-	create_space(Space.Type.TREASURE, Space.Data.new(), mark)
+	create_space(Space.Type.TREASURE, Space.Data.new({}), mark)
 	mark.available_Neighbors = {
 		Marker.Dir.LEFT: $Markers/Mark1,
 		Marker.Dir.RIGHT: $Markers/Mark10
 	}
 	
 	mark = $Markers/Mark10
-	create_space(Space.Type.SHOP, Space.Data.new(), mark)
+	create_space(Space.Type.SHOP, Space.Data.new({}), mark)
 	mark.available_Neighbors = {
 		Marker.Dir.LEFT: $Markers/Mark16
 	}
 	
 	#empty spaces
 	mark = $Markers/Mark13
-	create_space(Space.Type.BOSS_FIGHT, Space.Data.new(), mark)
+	create_space(Space.Type.BOSS_FIGHT, Space.Data.new({}), mark)
 	
 	mark = $Markers/Mark7
-	create_space(Space.Type.BOSS_FIGHT, Space.Data.new(), mark)
+	create_space(Space.Type.BOSS_FIGHT, Space.Data.new({}), mark)
 	
 	mark = $Markers/Mark25
-	create_space(Space.Type.BOSS_FIGHT, Space.Data.new(), mark)
+	create_space(Space.Type.BOSS_FIGHT, Space.Data.new({}), mark)
 	
 	mark = $Markers/Mark23
-	create_space(Space.Type.BOSS_FIGHT, Space.Data.new(), mark)
+	create_space(Space.Type.BOSS_FIGHT, Space.Data.new({}), mark)
 	
 	mark = $Markers/Mark22
-	create_space(Space.Type.BOSS_FIGHT, Space.Data.new(), mark)
+	create_space(Space.Type.BOSS_FIGHT, Space.Data.new({}), mark)
 	
 	mark = $Markers/Mark21
-	create_space(Space.Type.BOSS_FIGHT, Space.Data.new(), mark)
+	create_space(Space.Type.BOSS_FIGHT, Space.Data.new({}), mark)
 	
 	mark = $Markers/Mark2
-	create_space(Space.Type.BOSS_FIGHT, Space.Data.new(), mark)
+	create_space(Space.Type.BOSS_FIGHT, Space.Data.new({}), mark)
 	
 	mark = $Markers/Mark15
-	create_space(Space.Type.BOSS_FIGHT, Space.Data.new(), mark)
+	create_space(Space.Type.BOSS_FIGHT, Space.Data.new({}), mark)
 	
 	mark = $Markers/Mark9
-	create_space(Space.Type.BOSS_FIGHT, Space.Data.new(), mark)
+	create_space(Space.Type.BOSS_FIGHT, Space.Data.new({}), mark)
 	
 	mark = $Markers/Mark12
-	create_space(Space.Type.BOSS_FIGHT, Space.Data.new(), mark)
+	create_space(Space.Type.BOSS_FIGHT, Space.Data.new({}), mark)
 	
 	mark = $Markers/Mark6
-	create_space(Space.Type.BOSS_FIGHT, Space.Data.new(), mark)
+	create_space(Space.Type.BOSS_FIGHT, Space.Data.new({}), mark)
 	
 	mark = $Markers/Mark18
-	create_space(Space.Type.BOSS_FIGHT, Space.Data.new(), mark)
+	create_space(Space.Type.BOSS_FIGHT, Space.Data.new({}), mark)
 	
 	mark = $Markers/Mark17
-	create_space(Space.Type.BOSS_FIGHT, Space.Data.new(), mark)
+	create_space(Space.Type.BOSS_FIGHT, Space.Data.new({}), mark)
 	
 	mark = $Markers/Mark3
-	create_space(Space.Type.BOSS_FIGHT, Space.Data.new(), mark)
+	create_space(Space.Type.BOSS_FIGHT, Space.Data.new({}), mark)
 	
 	mark = $Markers/Mark14
-	create_space(Space.Type.BOSS_FIGHT, Space.Data.new(), mark)
+	create_space(Space.Type.BOSS_FIGHT, Space.Data.new({}), mark)
 
 func setup():
 	pass

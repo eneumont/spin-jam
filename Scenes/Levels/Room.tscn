@@ -89,18 +89,22 @@ scale = Vector2(0.70715714, 0.70715714)
 sprite_frames = SubResource("SpriteFrames_tlji0")
 
 [node name="Start" type="Node2D" parent="." unique_id=920234135]
-visible = false
 
-[node name="WelcomeBot" type="AnimatedSprite2D" parent="Start" unique_id=15263915]
-position = Vector2(220, 114.41663)
+[node name="StartBot" type="AnimatedSprite2D" parent="Start" unique_id=15263915]
+position = Vector2(140, 109)
+scale = Vector2(0.8513331, 0.8513331)
+sprite_frames = SubResource("SpriteFrames_gxbni")
+
+[node name="PicChar" type="AnimatedSprite2D" parent="Start" unique_id=939592513]
+position = Vector2(339, 192)
 scale = Vector2(0.8513331, 0.8513331)
 sprite_frames = SubResource("SpriteFrames_gxbni")
 
 [node name="OptionsBox" type="VBoxContainer" parent="Start" unique_id=1112821897]
-offset_left = 57.0
-offset_top = 260.41663
-offset_right = 439.0
-offset_bottom = 481.41663
+offset_left = 63.0
+offset_top = 331.0
+offset_right = 445.0
+offset_bottom = 552.0
 scale = Vector2(0.8733554, 0.8733554)
 
 [node name="OptionBtn1" type="Button" parent="Start/OptionsBox" unique_id=622596439]
@@ -124,11 +128,19 @@ text = "Option3
 is this thing a ma bob that does something cool"
 alignment = 0
 
+[node name="OptionBtn4" type="Button" parent="Start/OptionsBox" unique_id=1462325873]
+visible = false
+layout_mode = 2
+size_flags_vertical = 3
+text = "Option4
+is this thing a ma bob that does something cool"
+alignment = 0
+
 [node name="OpenText" type="Label" parent="Start" unique_id=811048618]
-offset_left = 6.0
-offset_top = 230.41663
-offset_right = 520.0
-offset_bottom = 262.41663
+offset_left = 12.0
+offset_top = 301.0
+offset_right = 526.0
+offset_bottom = 333.0
 scale = Vector2(0.8733554, 0.8733554)
 theme_override_font_sizes/font_size = 15
 text = "Welcome valued employee! How would you like to start your day?"

@@ -2,21 +2,31 @@ extends Node2D
 class_name Space
 
 enum Type {
-	START,
-	FIGHT, ELITE_FIGHT, BOSS_FIGHT,
+	START, FIGHT, ELITE_FIGHT, BOSS_FIGHT,
 	EVENT, RANDOM, SPIN, TREASURE,
 	TELEPORT, END, SHOP,
 }
 
 class Data:
+	var bgTex: Texture
 	var tp_pos: Vector3
 	var dialogue: Array
 	var options: Array
 	var enemy_list: Array
-	var items_list: Array
+	var item_list: Array
 	
-	func _init() -> void:
-		pass
+	##e.g. "bg": texture
+	func _init(keys: Dictionary) -> void:
+		for k in keys.keys():
+			match k:
+				"bg":
+					bgTex = keys[k]
+				"tp":
+					tp_pos = keys[k]
+				"enemy":
+					enemy_list = keys[k]
+				"item":
+					item_list = keys[k]
 
 var space_type: Type
 var data: Data

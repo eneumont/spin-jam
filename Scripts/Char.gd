@@ -2,13 +2,14 @@ class_name Char extends Resource
 
 enum Stat_Type {
 	Health, Offense, Endurance,
-	Utility, Luck, Mana,
+	Utility, Luck, Mana, Speed,
 }
 
 @export var base_Stats: Dictionary = {
 	Stat_Type.Health: 10,
 	Stat_Type.Offense: 5,
 	Stat_Type.Endurance: 5,
+	Stat_Type.Speed: 5,
 	Stat_Type.Utility: 5,
 	Stat_Type.Luck: 3,
 }
@@ -17,9 +18,18 @@ enum Stat_Type {
 	Stat_Type.Health: 0,
 	Stat_Type.Offense: 0,
 	Stat_Type.Endurance: 0,
+	Stat_Type.Speed: 5,
 	Stat_Type.Utility: 0,
 	Stat_Type.Luck: 0,
 }
+
+var act_level := 0
+var cur_level := 0
+
+func level_change(num: int = 1, up: bool = true):
+	for i in range(num):
+		act_level += 1 if up else -1
+		cur_level += 1 if up else -1
 
 ##1 is default and 2 is unlocked through a condition
 @export var spindials: Dictionary = {

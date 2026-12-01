@@ -37,6 +37,7 @@ func click(view: Node, evt: InputEvent, shape: int):
 				Type.StartDoor:
 					if PlayerData.main_char != 0:
 						#do other setup stuff
+						PlayerData.round = 1
 						get_tree().change_scene_to_file("res://Scenes/Levels/Main.tscn")
 				Type.Rewards:
 					pass
