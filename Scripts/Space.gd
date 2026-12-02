@@ -52,21 +52,21 @@ func activate():
 		Type.START:
 			manager.changeRoom(Room.RoomType.START)
 		Type.FIGHT, Type.ELITE_FIGHT, Type.BOSS_FIGHT:
-			pass
+			manager.changeRoom(Room.RoomType.FIGHT)
 		Type.EVENT:
-			pass
+			manager.changeRoom(Room.RoomType.EVENT)
 		Type.RANDOM:
 			pass
 		Type.SPIN:
-			pass
+			manager.changeRoom(Room.RoomType.SPIN)
 		Type.TREASURE:
-			pass
+			manager.changeRoom(Room.RoomType.TREASURE)
 		Type.TELEPORT:
-			pass
+			manager.changeRoom(Room.RoomType.TELEPORT)
 		Type.END:
-			pass
+			manager.changeRoom(Room.RoomType.END)
 		Type.SHOP:
-			pass
+			manager.changeRoom(Room.RoomType.SHOP)
 
 func fight():
 	pass

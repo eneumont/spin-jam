@@ -89,6 +89,7 @@ scale = Vector2(0.70715714, 0.70715714)
 sprite_frames = SubResource("SpriteFrames_tlji0")
 
 [node name="Start" type="Node2D" parent="." unique_id=920234135]
+visible = false
 
 [node name="StartBot" type="AnimatedSprite2D" parent="Start" unique_id=15263915]
 position = Vector2(140, 109)

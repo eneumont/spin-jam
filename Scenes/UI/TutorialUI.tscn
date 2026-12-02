@@ -167,4 +167,4 @@ text = ">>>"
 [connection signal="button_up" from="Confirm/YesBtn" to="." method="skip"]
 [connection signal="button_up" from="Confirm/NoBtn" to="." method="next"]
 [connection signal="button_up" from="Welcome/NextBtn" to="." method="next"]
-[connection signal="button_up" from="FirstInfo/NextBtn" to="." method="doRoom" binds= [false, true]]
+[connection signal="button_up" from="FirstInfo/NextBtn" to="." method="doRoom" binds= [true, false]]
